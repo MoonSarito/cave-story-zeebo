@@ -1,6 +1,6 @@
 # Cave Story for Zeebo
 
-Unofficial Cave Story port for the Zeebo console, based on CSE2, by Moon Sarito.
+Unofficial Cave Story port for the Zeebo console by Moon Sarito, based on CSE2.
 
 **Download:** see the **Releases** page (English and Brazilian Portuguese).
 
