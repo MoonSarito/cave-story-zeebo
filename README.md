@@ -6,7 +6,7 @@ Unofficial Cave Story port for the Zeebo console, based on CSE2, by Moon Sarito.
 
 ## The story behind this port
 
-For those who don't know, the Zeebo is a very rare console made by Zeebo Inc. together with TecToy and Qualcomm, released mainly in Brazil and Mexico. It was a gift from my father and played a major role in my childhood. Since Cave Story was one of the first indie games I ever played, I wanted to try porting it to the console that defined so much of my youth. I know the Zeebo was a complete failure, but I wanted to show some love to such an important part of my childhood.
+For those who don't know, the Zeebo is a very rare console made by TecToy. together with Zeebo Inc and Qualcomm, released only in Brazil, Mexico, China and India It was a gift from my father and played a major role in my childhood. Since Cave Story was one of the first indie games I ever played, I wanted to try porting it to the console that defined so much of my youth. I know the Zeebo was a complete failure, but I wanted to show some love to such an important part of my childhood.
 
 The biggest challenge is that there's very little documentation for the Zeebo. It was a massive headache to track down the Zeebo SDK and adapt CSE2 to BREW, the console's operating system. The development environment was old-school: the Zeebo SDK and BREW 4.0.2 on a Windows XP virtual machine (VirtualBox). At first, the game ran at half speed, the audio stuttered and the gamepad didn't work properly, so it took a long time to polish and test everything.
 
